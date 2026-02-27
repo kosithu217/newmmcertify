@@ -79,7 +79,7 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link text-primary ms-4" href="{{ url('/connect-hub') }}">Public Profile Listing</a>
+                            <a class="nav-link text-primary ms-4" href="{{ url('/connect-hub') }}">Education Directory</a>
                         </li>
 
 

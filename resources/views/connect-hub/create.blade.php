@@ -15,7 +15,7 @@
             <div class="row align-items-center">
                 <div class="col-md-8">
                     <h2 class="text-white mb-2"><i class="fas fa-plus-circle me-2"></i>Add New Institute</h2>
-                    <p class="text-white-50 mb-0">Share your institute information with the community</p>
+                    <p class="text-white-50 mb-0">Showcase your institute and connect with a wider audience </p>
                 </div>
                 <div class="col-md-4 text-md-end">
                     <a href="{{ route('connect-hub') }}" class="btn btn-light">
@@ -57,6 +57,25 @@
                     
                 <form action="{{ route('connect-hub.store') }}" method="POST" enctype="multipart/form-data" id="instituteForm">
                     @csrf
+                    
+                    <!-- Image Gallery -->
+                    <div class="form-card mb-4">
+                        <div class="form-card-header">
+                            <i class="fas fa-images me-2"></i>Image Gallery
+                        </div>
+                        <div class="form-card-body">
+                            <div class="upload-area text-center" id="galleryUploadArea">
+                                <input type="file" id="gallery" name="gallery[]" class="d-none" multiple accept="image/*">
+                                <label for="gallery" class="upload-label">
+                                    <i class="fas fa-images fa-3x text-primary mb-3"></i>
+                                    <h6>Upload Gallery Images</h6>
+                                    <p class="text-muted small mb-0">Drag & drop or click to browse</p>
+                                    <p class="text-muted small">Upload up to 6 images (JPG, PNG - Max 2MB each)</p>
+                                </label>
+                                <div id="galleryPreview" class="mt-3 row g-2" style="display: none;"></div>
+                            </div>
+                        </div>
+                    </div>    
                     
                     <!-- Institute Information -->
                     <div class="form-card mb-4">
@@ -230,25 +249,6 @@
                                         <input type="email" class="form-control form-control-modern" id="email" name="email" placeholder="info@example.com" value="{{ old('email') }}">
                                     </div>
                                 </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Image Gallery -->
-                    <div class="form-card mb-4">
-                        <div class="form-card-header">
-                            <i class="fas fa-images me-2"></i>Image Gallery
-                        </div>
-                        <div class="form-card-body">
-                            <div class="upload-area text-center" id="galleryUploadArea">
-                                <input type="file" id="gallery" name="gallery[]" class="d-none" multiple accept="image/*">
-                                <label for="gallery" class="upload-label">
-                                    <i class="fas fa-images fa-3x text-primary mb-3"></i>
-                                    <h6>Upload Gallery Images</h6>
-                                    <p class="text-muted small mb-0">Drag & drop or click to browse</p>
-                                    <p class="text-muted small">Upload up to 6 images (JPG, PNG - Max 2MB each)</p>
-                                </label>
-                                <div id="galleryPreview" class="mt-3 row g-2" style="display: none;"></div>
                             </div>
                         </div>
                     </div>
