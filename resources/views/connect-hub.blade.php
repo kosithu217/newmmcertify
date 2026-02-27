@@ -82,24 +82,31 @@
                             </div>
                         @endif
                     </div>
-                    <div class="col-md-10 d-flex align-items-center">
-                        <div class="card-body">
-                            <h5 class="card-title fw-bold mb-2">
-                                {{ $institute->institute_name }}
-                                @if($institute->mmcertify_verified)
-                                    <span class="badge bg-success ms-2"><i class="fas fa-check-circle"></i> Verified</span>
-                                @endif
-                            </h5>
-                            <div class="institute-info">
-                                @if($institute->location)
-                                    <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i>{{ $institute->location }}</p>
-                                @endif
-                                @if($institute->phone)
-                                    <p class="mb-1"><i class="fas fa-phone text-primary me-2"></i>{{ $institute->phone }}</p>
-                                @endif
-                                @if($institute->email)
-                                    <p class="mb-0"><i class="fas fa-envelope text-primary me-2"></i>{{ $institute->email }}</p>
-                                @endif
+                    <div class="col-md-10 d-flex">
+                        <div class="card-body d-flex flex-column h-100">
+                            <div>
+                                <h5 class="card-title fw-bold mb-2">
+                                    {{ $institute->institute_name }}
+                                    @if($institute->mmcertify_verified)
+                                        <span class="badge bg-success ms-2"><i class="fas fa-check-circle"></i> Verified</span>
+                                    @endif
+                                </h5>
+                            </div>
+                            <div class="institute-meta-row d-flex justify-content-between align-items-end mt-auto">
+                                <div class="institute-info">
+                                    @if($institute->location)
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i>{{ $institute->location }}</p>
+                                    @endif
+                                    @if($institute->phone)
+                                        <p class="mb-1"><i class="fas fa-phone text-primary me-2"></i>{{ $institute->phone }}</p>
+                                    @endif
+                                    @if($institute->email)
+                                        <p class="mb-0"><i class="fas fa-envelope text-primary me-2"></i>{{ $institute->email }}</p>
+                                    @endif
+                                </div>
+                                <div class="published-date ms-3">
+                                    <p class="mb-0">Published on: {{ optional($institute->created_at)->format('d, M Y') }}</p>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -269,6 +276,17 @@
         width: 20px;
     }
 
+    .institute-meta-row {
+        gap: 0.75rem;
+    }
+
+    .published-date {
+        font-size: 0.85rem;
+        color: #6c757d;
+        text-align: right;
+        white-space: nowrap;
+    }
+
     .badge {
         font-size: 0.75rem;
         padding: 0.35rem 0.65rem;
@@ -303,6 +321,17 @@
         .btn-modern {
             padding: 0.65rem 1.5rem;
             font-size: 0.9rem;
+        }
+
+        .institute-meta-row {
+            display: block !important;
+        }
+
+        .institute-meta-row .published-date {
+            margin-left: 0 !important;
+            margin-top: 0.5rem;
+            text-align: left;
+            white-space: normal;
         }
     }
 </style>

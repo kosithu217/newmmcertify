@@ -49,14 +49,14 @@
         class="sidenav navbar navbar-vertical navbar-expand-xs border-0 border-radius-xl my-3 fixed-start ms-3   bg-gradient-dark"
         id="sidenav-main">
 
-        <div class="sidenav-header">
+        {{-- <div class="sidenav-header">
             <i class="fas fa-times p-3 cursor-pointer text-white opacity-5 position-absolute end-0 top-0 d-none d-xl-none"
                 aria-hidden="true" id="iconSidenav"></i>
             <a class="navbar-brand d-flex justify-content-center w-100 m-0" href="{{ url('/') }}">
                 <img src="https://mmcertify.com/mmlogo.png" class="navbar-brand-img" style="max-height: 70px;" alt="main_logo">
-                <!--<span class="ms-1 font-weight-bold text-white">Admin Panel</span>-->
+                <span class="ms-1 font-weight-bold text-white">Admin Panel</span>
             </a>
-        </div>
+        </div> --}}
 
 
         <hr class="horizontal light mt-0 mb-2">
@@ -129,7 +129,7 @@
                             <i class="material-icons opacity-10">add_circle</i>
                         </div>
 
-                        <span class="nav-link-text ms-1">Create Public Profile</span>
+                        <span class="nav-link-text ms-1">Create Education Directory</span>
                     </a>
                 </li>
 

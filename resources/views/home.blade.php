@@ -230,7 +230,7 @@
         </div>
         
         <!--Visiion & Mission-->
-        <div class="container mt-5" id="vision-mission">
+        {{-- <div class="container mt-5" id="vision-mission">
             <div class="row">
                 <div class="col-12 para">
                     <h3 class="title">Vision</h3>
@@ -246,10 +246,14 @@
             </div>
             
             <hr>
-        </div>
+        </div> --}}
+
+                            <div class="text-center ">
+                        <img src="{{ asset('/images/VisionMission.png') }}" class="img p-lg-5 p-md-5" alt="" />    
+                    </div>
         
         <!--Core Values-->
-        <div class="container mt-5" id="core-values">
+        {{-- <div class="container mt-5" id="core-values">
             <div class="row">
                 <div class="col-12 para">
                     <h3 class="title">Core Values</h3>
@@ -308,7 +312,7 @@
             </div>
             
             <hr>
-        </div>
+        </div> --}}
         
         <!--Product & Service-->
         <div class="container mt-5" id="product-service">

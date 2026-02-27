@@ -66,7 +66,7 @@ class ConnectHubController extends Controller
             'jobs' => 'nullable|array',
             'jobs.*' => 'nullable|string|max:255',
             'website' => 'nullable|url|max:255',
-            'phone' => 'nullable|string|max:20',
+            'phone' => 'nullable|string|max:255',
             'email' => 'nullable|email|max:255',
             'gallery' => 'nullable|array',
             'gallery.*' => 'image|mimes:jpg,jpeg,png|max:2048'
@@ -184,7 +184,7 @@ class ConnectHubController extends Controller
             'jobs' => 'nullable|array',
             'jobs.*' => 'nullable|string|max:255',
             'website' => 'nullable|url|max:255',
-            'phone' => 'nullable|string|max:20',
+            'phone' => 'nullable|string|max:255',
             'email' => 'nullable|email|max:255',
             'gallery' => 'nullable|array',
             'gallery.*' => 'image|mimes:jpg,jpeg,png|max:2048'
