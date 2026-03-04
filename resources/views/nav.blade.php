@@ -66,7 +66,7 @@
                                 <li><a class="dropdown-item" href="{{ url('/#about-us') }}">About Us</a></li>
                                 <li><hr class="dropdown-divider"></li>
                                 <li><a class="dropdown-item" href="{{ url('/#vision-mission') }}">Vision & Mission</a></li>
-                                <li><a class="dropdown-item" href="{{ url('/#core-values') }}">Core Values</a></li>
+                                {{-- <li><a class="dropdown-item" href="{{ url('/#core-values') }}">Core Values</a></li> --}}
                             </ul>
                         </li>
                         
