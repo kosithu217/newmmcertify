@@ -68,7 +68,7 @@
 
                         <div class="input-group input-group-static mb-4">
                             <label>Blog Content</label>
-                            <textarea name="body" class="form-control @error('body') is-invalid @enderror" rows="8" required>{{ old('body') }}</textarea>
+                            <textarea id="blog-editor" name="body" class="form-control @error('body') is-invalid @enderror" rows="8" required>{{ old('body') }}</textarea>
                             @error('body')
                                 <div class="invalid-feedback">{{ $message }}</div>
                             @enderror
@@ -84,4 +84,27 @@
         </div>
     </div>
 </div>
+@endsection
+
+@section('js')
+<script src="https://cdn.tiny.cloud/1/jm3py9bawzkdoqpdsoj9mllph18h64y9b2wknn7mrj7bdk04/tinymce/6/tinymce.min.js" referrerpolicy="origin"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    tinymce.init({
+        selector: '#blog-editor',
+        plugins: 'advlist lists link',
+        toolbar: 'undo redo | blocks | bold italic | alignleft aligncenter alignright alignjustify | bullist numlist outdent indent | link',
+        menubar: false,
+        height: 300,
+        width: '100%',
+        advlist_bullet_styles: 'default,circle,square',
+        advlist_number_styles: 'default,lower-alpha,lower-roman,upper-alpha,upper-roman',
+        setup: function (editor) {
+            editor.on('change', function () {
+                editor.save();
+            });
+        }
+    });
+});
+</script>
 @endsection
