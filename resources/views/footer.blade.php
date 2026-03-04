@@ -113,15 +113,14 @@
 }
 
 .footer-links-container {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px 40px;
+    max-width: 600px;
 }
 
 .footer-links-row {
-    display: flex;
-    gap: 80px;
-    align-items: center;
+    display: contents;
 }
 
 .footer-link {
@@ -132,8 +131,8 @@
     transition: all 0.3s ease;
     opacity: 0.9;
     white-space: nowrap;
-    padding: 8px 15px;
-    margin: 0 5px;
+    padding: 8px 0;
+    text-align: left;
 }
 
 .footer-link:hover {
@@ -293,8 +292,8 @@
 
 /* Responsive Design */
 @media (max-width: 992px) {
-    .footer-links-row {
-        gap: 50px;
+    .footer-links-container {
+        gap: 20px 30px;
     }
 }
 
@@ -303,15 +302,15 @@
         padding: 0 15px;
     }
     
-    .footer-links-row {
-        flex-direction: column;
+    .footer-links-container {
+        grid-template-columns: 1fr;
         gap: 12px;
-        text-align: center;
+        max-width: 100%;
     }
     
     .footer-link {
         padding: 4px 8px;
-        margin: 0 2px;
+        text-align: center;
     }
     
     .modern-footer .col-md-4,
@@ -345,13 +344,12 @@
 }
 
 @media (max-width: 480px) {
-    .footer-links-row {
+    .footer-links-container {
         gap: 8px;
     }
     
     .footer-link {
         padding: 3px 5px;
-        margin: 0 1px;
         font-size: 13px;
     }
     
