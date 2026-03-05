@@ -50,12 +50,12 @@
             .overlay p {
                 font-size: 1.25rem;
             }
-            .para p{
+            /* .para p{
                 text-align: justify;
                 text-indent: 3em;
                 color: rgba(0, 0, 0, 0.75);
                 font-size: 0.9em;
-            }
+            } */
             .title{
                 color: #344767;
                 font-weight: bolder;
@@ -248,8 +248,8 @@
             <hr>
         </div> --}}
 
-                            <div class="text-center ">
-                        <img src="{{ asset('/images/VisionMission.png') }}" class="img p-lg-5 p-md-5" alt="" />    
+                    <div class="text-center " id="vision-mission">
+                        <img src="{{ asset('/images/VisionMission.svg') }}" class="img p-lg-5 p-md-5" alt="" />    
                     </div>
         
         <!--Core Values-->

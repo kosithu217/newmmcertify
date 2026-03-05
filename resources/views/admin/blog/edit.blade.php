@@ -125,10 +125,28 @@
         </div>
     </div>
 </div>
+@endsection
 
-@push('scripts')
+@section('js')
+<script src="https://cdn.tiny.cloud/1/jm3py9bawzkdoqpdsoj9mllph18h64y9b2wknn7mrj7bdk04/tinymce/6/tinymce.min.js" referrerpolicy="origin"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function() {
+    tinymce.init({
+        selector: '#blog-editor',
+        plugins: 'advlist lists link',
+        toolbar: 'undo redo | blocks | bold italic | alignleft aligncenter alignright alignjustify | bullist numlist outdent indent | link',
+        menubar: false,
+        height: 300,
+        width: '100%',
+        advlist_bullet_styles: 'default,circle,square',
+        advlist_number_styles: 'default,lower-alpha,lower-roman,upper-alpha,upper-roman',
+        setup: function (editor) {
+            editor.on('change', function () {
+                editor.save();
+            });
+        }
+    });
+
     // Auto hide alert messages after 3 seconds
     setTimeout(function() {
         const alerts = document.querySelectorAll('.alert');
@@ -212,5 +230,4 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 </script>
-@endpush
 @endsection
