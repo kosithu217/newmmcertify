@@ -679,7 +679,7 @@ to travel back in person.
         <div class="container my-5">
             <h2 class="text-center mb-4 title">Contact Information</h2>
             <div class="text-center small my-3">
-            MMCertify.com is owned and managed by <strong>Grace Myanmar Global Enterprise Co., Ltd.</strong>, a company registered with the Directorate of Investment and Company Administration (DICA), Registration&nbsp;No.&nbsp;143701395.
+            MMCertify.com is owned and managed by <strong>Digiserve Myanmar Co., Ltd.</strong>, a company registered with the Directorate of Investment and Company Administration (DICA), Registration&nbsp;No.&nbsp;146979793.
         </div>
             <div class="row g-4 justify-content-center">
                 <div class="col-md-5">
